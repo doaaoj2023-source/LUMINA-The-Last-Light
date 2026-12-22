@@ -1,0 +1,108 @@
+{
+  "character": "Nir",
+  "design": "white fluffy cat amber eyes royal blue cape with golden star",
+  "source_native": "1774x887 per sheet; 4 columns x 2 rows",
+  "frame_canvas": [
+    512,
+    512
+  ],
+  "total_unique_frames": 40,
+  "animations": {
+    "idle": {
+      "frames": 8,
+      "fps": 4,
+      "loop": true,
+      "right_frames": [
+        "assets/characters/nir/idle/right/idle_01.png",
+        "assets/characters/nir/idle/right/idle_02.png",
+        "assets/characters/nir/idle/right/idle_03.png",
+        "assets/characters/nir/idle/right/idle_04.png",
+        "assets/characters/nir/idle/right/idle_05.png",
+        "assets/characters/nir/idle/right/idle_06.png",
+        "assets/characters/nir/idle/right/idle_07.png",
+        "assets/characters/nir/idle/right/idle_08.png"
+      ],
+      "foot_anchor": [
+        256,
+        470
+      ]
+    },
+    "walk": {
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "right_frames": [
+        "assets/characters/nir/walk/right/walk_01.png",
+        "assets/characters/nir/walk/right/walk_02.png",
+        "assets/characters/nir/walk/right/walk_03.png",
+        "assets/characters/nir/walk/right/walk_04.png",
+        "assets/characters/nir/walk/right/walk_05.png",
+        "assets/characters/nir/walk/right/walk_06.png",
+        "assets/characters/nir/walk/right/walk_07.png",
+        "assets/characters/nir/walk/right/walk_08.png"
+      ],
+      "foot_anchor": [
+        256,
+        470
+      ]
+    },
+    "run": {
+      "frames": 8,
+      "fps": 11,
+      "loop": true,
+      "right_frames": [
+        "assets/characters/nir/run/right/run_01.png",
+        "assets/characters/nir/run/right/run_02.png",
+        "assets/characters/nir/run/right/run_03.png",
+        "assets/characters/nir/run/right/run_04.png",
+        "assets/characters/nir/run/right/run_05.png",
+        "assets/characters/nir/run/right/run_06.png",
+        "assets/characters/nir/run/right/run_07.png",
+        "assets/characters/nir/run/right/run_08.png"
+      ],
+      "foot_anchor": [
+        256,
+        470
+      ]
+    },
+    "jump": {
+      "frames": 8,
+      "fps": 7,
+      "loop": false,
+      "right_frames": [
+        "assets/characters/nir/jump/right/jump_01.png",
+        "assets/characters/nir/jump/right/jump_02.png",
+        "assets/characters/nir/jump/right/jump_03.png",
+        "assets/characters/nir/jump/right/jump_04.png",
+        "assets/characters/nir/jump/right/jump_05.png",
+        "assets/characters/nir/jump/right/jump_06.png",
+        "assets/characters/nir/jump/right/jump_07.png",
+        "assets/characters/nir/jump/right/jump_08.png"
+      ],
+      "foot_anchor": [
+        256,
+        470
+      ]
+    },
+    "react": {
+      "frames": 8,
+      "fps": 4,
+      "loop": false,
+      "right_frames": [
+        "assets/characters/nir/react/right/react_01.png",
+        "assets/characters/nir/react/right/react_02.png",
+        "assets/characters/nir/react/right/react_03.png",
+        "assets/characters/nir/react/right/react_04.png",
+        "assets/characters/nir/react/right/react_05.png",
+        "assets/characters/nir/react/right/react_06.png",
+        "assets/characters/nir/react/right/react_07.png",
+        "assets/characters/nir/react/right/react_08.png"
+      ],
+      "foot_anchor": [
+        256,
+        470
+      ]
+    }
+  },
+  "quality_note": "Source drawings are not 4K. Automatic alpha repair may leave thin halos; inspect previews. No source content was AI-upscaled."
+}

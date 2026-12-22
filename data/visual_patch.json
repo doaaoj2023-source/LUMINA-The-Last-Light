@@ -1,0 +1,247 @@
+{
+  "world_size": [
+    2172,
+    724
+  ],
+  "viewport": [
+    1280,
+    720
+  ],
+  "hub": {
+    "bridge_sign_anchor_world": [
+      1175,
+      330
+    ],
+    "sign_file": "assets/bridge_return_arrow.png",
+    "components": [
+      "rope",
+      "planks",
+      "hook"
+    ],
+    "entrance_requires": [
+      "bridge_inspected",
+      "lantern_on",
+      "energy>0"
+    ],
+    "key_center_world": [
+      1995,
+      345
+    ],
+    "key_visual_height": 100
+  },
+  "hollow": {
+    "clue": "Match the crystal.",
+    "correct_door": "door2",
+    "rune_reveal": "lantern_on and energy>0 and near doorway; use actual door interaction proximity, not distance to high rune pixels",
+    "correct_chest": "matching crystal marker revealed by lantern, wrong chest empty"
+  },
+  "hud": {
+    "heart_rects": [
+      [
+        116,
+        20,
+        32,
+        30
+      ],
+      [
+        152,
+        20,
+        32,
+        30
+      ],
+      [
+        188,
+        20,
+        32,
+        30
+      ]
+    ],
+    "energy_rect": [
+      112,
+      54,
+      190,
+      51
+    ],
+    "key_counter_rect": [
+      1080,
+      20,
+      145,
+      44
+    ],
+    "inventory_rects": [
+      [
+        1070,
+        72,
+        46,
+        46
+      ],
+      [
+        1122,
+        72,
+        46,
+        46
+      ],
+      [
+        1174,
+        72,
+        46,
+        46
+      ]
+    ],
+    "objective_rect": [
+      390,
+      18,
+      500,
+      38
+    ],
+    "pause_rect": [
+      1230,
+      20,
+      32,
+      32
+    ],
+    "dialogue_panel_rect": [
+      355,
+      590,
+      570,
+      94
+    ],
+    "nir_portrait_rect": [
+      366,
+      600,
+      72,
+      72
+    ],
+    "dialogue_text_rect": [
+      452,
+      605,
+      455,
+      62
+    ],
+    "interaction_prompt": "one nearby icon + key; at most 1\u20133 words; clamp within viewport",
+    "energy_fill_file": "hud/energy_fill_aligned.png",
+    "energy_fill_clip_native_x": [
+      78,
+      387
+    ],
+    "dialogue_panel_file": "hud/nir_dialogue_panel.png",
+    "lumina_portrait_file": "hud/lumina_portrait.png",
+    "lumina_portrait_rect": [
+      18,
+      14,
+      96,
+      96
+    ]
+  },
+  "puzzle": {
+    "template": "puzzle/memory_template.png",
+    "card_rects": [
+      [
+        339,
+        190,
+        162,
+        150
+      ],
+      [
+        522,
+        190,
+        162,
+        150
+      ],
+      [
+        704,
+        190,
+        162,
+        150
+      ],
+      [
+        888,
+        190,
+        162,
+        150
+      ],
+      [
+        339,
+        355,
+        162,
+        150
+      ],
+      [
+        522,
+        355,
+        162,
+        150
+      ],
+      [
+        704,
+        355,
+        162,
+        150
+      ],
+      [
+        888,
+        355,
+        162,
+        150
+      ]
+    ],
+    "faces": [
+      "flower",
+      "lantern",
+      "mushroom",
+      "crystal"
+    ],
+    "back": "puzzle/card_back.png",
+    "timer_center": [
+      991,
+      139
+    ],
+    "pairs_center": [
+      794,
+      554
+    ],
+    "restart_hitbox": [
+      388,
+      530,
+      190,
+      51
+    ],
+    "hint_hitbox": [
+      885,
+      530,
+      180,
+      51
+    ],
+    "close_hitbox": [
+      1057,
+      65,
+      58,
+      58
+    ],
+    "start": "use first click on cards or short Start overlay before preview; preserve original rules",
+    "notes": "Reference has 3 unique faces; crystal is provisional fourth. All card positions use equal 162x150 rectangles; use same rendered position for art and hitbox. Original interface has no Start button."
+  },
+  "guidance": {
+    "policy": "icons first; one-time event IDs persisted for current run; never repeat on re-entry; one active message; no queue of obsolete messages",
+    "duration_s": 3.5,
+    "fade_s": 0.2,
+    "cooldown_s": 8,
+    "max_lines": 2,
+    "max_words": 8,
+    "events": {
+      "bridge_first_inspection": {
+        "icon": "bridge_return_arrow",
+        "text": null
+      },
+      "hollow_first_entry": {
+        "icon": "lantern",
+        "text": "Try your lantern."
+      },
+      "correct_clue": {
+        "icon": "rune_crystal",
+        "text": null
+      }
+    },
+    "prompt_does_not_pause_world": true
+  }
+}

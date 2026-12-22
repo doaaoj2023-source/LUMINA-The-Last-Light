@@ -1,0 +1,820 @@
+{
+  "status": "art placement draft v2; not runtime tested",
+  "world_size": [
+    2172,
+    724
+  ],
+  "logical_viewport": [
+    1280,
+    720
+  ],
+  "coordinate_system": "native pixel; top-left; player feet anchor; camera X 0..892, Y=2; no stretch",
+  "physics_proposal": {
+    "player_visual_height": 100,
+    "player_collision_size": [
+      34,
+      82
+    ],
+    "walk_speed": 220,
+    "run_speed": 240,
+    "jump_velocity": -560,
+    "gravity": 1120,
+    "max_jump_height": 140,
+    "same_height_jump_range_run": 240,
+    "notes": "No double jump. One-way top platforms, down+jump drop-through in challenge. Step slope interpolation; collision at feet. Max horizontal jump 240px, hub gap 315px, plus explicit locked crossing. Maximum theoretical rising jump distance at 92px rise ~190px."
+  },
+  "rooms": {
+    "hub": {
+      "spawn_feet": [
+        100,
+        416
+      ],
+      "walk_surfaces": [
+        [
+          [
+            15,
+            416
+          ],
+          [
+            280,
+            416
+          ],
+          [
+            420,
+            410
+          ],
+          [
+            620,
+            416
+          ],
+          [
+            800,
+            423
+          ],
+          [
+            1010,
+            405
+          ],
+          [
+            1170,
+            395
+          ],
+          [
+            1325,
+            394
+          ]
+        ],
+        [
+          [
+            1640,
+            395
+          ],
+          [
+            1800,
+            400
+          ],
+          [
+            1960,
+            410
+          ],
+          [
+            2150,
+            421
+          ]
+        ]
+      ],
+      "triggers": [
+        {
+          "id": "challenge_entry",
+          "rect": [
+            420,
+            280,
+            155,
+            150
+          ],
+          "action": "E",
+          "destination": "challenge",
+          "requires": "bridge_inspected",
+          "return_feet": [
+            495,
+            412
+          ]
+        },
+        {
+          "id": "hollow_entry",
+          "rect": [
+            895,
+            275,
+            155,
+            145
+          ],
+          "action": "E",
+          "destination": "hollow",
+          "requires": "bridge_inspected",
+          "return_feet": [
+            960,
+            410
+          ]
+        },
+        {
+          "id": "charge",
+          "rect": [
+            655,
+            230,
+            130,
+            200
+          ],
+          "action": "E",
+          "effect": "energy=100"
+        },
+        {
+          "id": "inspect_repair",
+          "rect": [
+            1190,
+            320,
+            135,
+            110
+          ],
+          "action": "E",
+          "effect": "inspect_or_repair"
+        },
+        {
+          "id": "memory_gate",
+          "rect": [
+            1910,
+            240,
+            180,
+            190
+          ],
+          "action": "E",
+          "requires": "bridge_repaired",
+          "effect": "memory_puzzle"
+        }
+      ],
+      "placements": [
+        {
+          "id": "bridge_patch",
+          "file": "assets/bridge_patch.png",
+          "rect": [
+            1305,
+            333,
+            355,
+            108
+          ],
+          "condition": "bridge_repaired",
+          "surface_y": 395
+        },
+        {
+          "id": "gate_lock",
+          "file": "assets/gate_lock.png",
+          "rect": [
+            1938,
+            231,
+            125,
+            144
+          ],
+          "condition": "not memory_solved"
+        },
+        {
+          "id": "key_gold",
+          "file": "assets/key_gold.png",
+          "rect": [
+            1985,
+            332,
+            42,
+            72
+          ],
+          "condition": "memory_solved and not key_collected"
+        }
+      ],
+      "conditional_surface": [
+        [
+          1325,
+          394
+        ],
+        [
+          1640,
+          395
+        ]
+      ],
+      "locked_boundary": {
+        "x": 1325,
+        "until": "bridge_repaired",
+        "reason": "Bridge unstable; find three parts. Do not allow crossing at any height."
+      },
+      "notes": "Doors are backdrop entrances: E from the path directly in front; stairs are decorative depth, not separate climb. Decorative lower river rocks and far-right descending stairs are not traversable.",
+      "image": "backgrounds/hub.png"
+    },
+    "challenge": {
+      "spawn_feet": [
+        250,
+        470
+      ],
+      "walk_surfaces": [
+        [
+          [
+            35,
+            470
+          ],
+          [
+            390,
+            470
+          ],
+          [
+            590,
+            466
+          ],
+          [
+            730,
+            466
+          ]
+        ],
+        [
+          [
+            745,
+            413
+          ],
+          [
+            920,
+            413
+          ]
+        ],
+        [
+          [
+            965,
+            355
+          ],
+          [
+            1130,
+            355
+          ]
+        ],
+        [
+          [
+            1165,
+            305
+          ],
+          [
+            1450,
+            305
+          ]
+        ],
+        [
+          [
+            470,
+            650
+          ],
+          [
+            1190,
+            650
+          ]
+        ],
+        [
+          [
+            1190,
+            558
+          ],
+          [
+            1430,
+            558
+          ]
+        ],
+        [
+          [
+            1430,
+            576
+          ],
+          [
+            1670,
+            576
+          ]
+        ],
+        [
+          [
+            1680,
+            510
+          ],
+          [
+            2050,
+            510
+          ]
+        ],
+        [
+          [
+            1670,
+            305
+          ],
+          [
+            2150,
+            305
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "id": "rope_chest",
+          "file": "assets/chest_closed.png",
+          "rect": [
+            1030,
+            587,
+            74,
+            63
+          ],
+          "switch_to": "assets/chest_open.png",
+          "reward": "rope"
+        },
+        {
+          "id": "lever",
+          "file": "assets/lever.png",
+          "rect": [
+            1270,
+            485,
+            55,
+            73
+          ]
+        },
+        {
+          "id": "planks_chest",
+          "file": "assets/chest_closed.png",
+          "rect": [
+            1745,
+            242,
+            74,
+            63
+          ],
+          "switch_to": "assets/chest_open.png",
+          "reward": "planks"
+        }
+      ],
+      "moving_hazards": [
+        {
+          "id": "thorn_A",
+          "file": "assets/thorn.png",
+          "rect_high": [
+            470,
+            408,
+            125,
+            58
+          ],
+          "rect_low": [
+            470,
+            466,
+            125,
+            58
+          ],
+          "floor_y": 466,
+          "cycle_seconds": 3.6,
+          "safe_seconds": 1.8,
+          "phase_seconds": 0
+        },
+        {
+          "id": "thorn_B",
+          "file": "assets/thorn.png",
+          "rect_high": [
+            790,
+            592,
+            125,
+            58
+          ],
+          "rect_low": [
+            790,
+            650,
+            125,
+            58
+          ],
+          "floor_y": 650,
+          "cycle_seconds": 4.2,
+          "safe_seconds": 1.8,
+          "phase_seconds": 0.8
+        }
+      ],
+      "moving_platforms": [
+        {
+          "id": "lift",
+          "file": "assets/moving_platform.png",
+          "size": [
+            174,
+            48
+          ],
+          "top_path": [
+            [
+              1560,
+              558
+            ],
+            [
+              1560,
+              305
+            ]
+          ],
+          "speed": 85,
+          "dwell_seconds": 2.5,
+          "condition": "lever_active",
+          "rope_file": "assets/lift_rope.png",
+          "rope_anchors": [
+            [
+              1510,
+              100
+            ],
+            [
+              1610,
+              100
+            ]
+          ],
+          "anchor": "center_x,top_y"
+        }
+      ],
+      "triggers": [
+        {
+          "id": "return_entry",
+          "rect": [
+            75,
+            300,
+            200,
+            180
+          ],
+          "action": "E",
+          "destination": "hub",
+          "spawn_feet": [
+            495,
+            412
+          ]
+        },
+        {
+          "id": "rope",
+          "rect": [
+            1000,
+            560,
+            130,
+            90
+          ],
+          "action": "E",
+          "effect": "collect_rope_once"
+        },
+        {
+          "id": "lever",
+          "rect": [
+            1240,
+            475,
+            125,
+            100
+          ],
+          "action": "E",
+          "requires": "rope_collected",
+          "effect": "activate_lift"
+        },
+        {
+          "id": "planks",
+          "rect": [
+            1710,
+            220,
+            130,
+            90
+          ],
+          "action": "E",
+          "requires": "lift_ridden",
+          "effect": "collect_planks_once"
+        },
+        {
+          "id": "return_exit",
+          "rect": [
+            1940,
+            130,
+            190,
+            180
+          ],
+          "action": "E",
+          "destination": "hub",
+          "spawn_feet": [
+            495,
+            412
+          ]
+        }
+      ],
+      "notes": "Required route: cross first moving thorn, drop to lower floor at x730 (down+jump drops through one-way platforms), cross second moving thorn, collect rope, jump 92px up onto lower shelf, activate lever, board lift at y558, ride to y305 and step right to upper landing. Upper stepping stones optional, not alternate completion: require rope and actual lift ride for planks. Lift_ridden set only while supported on lift during ascent reaching top. Safe return via left arch or right arch; if on lower floor before rope, walk left then use checkpoint return prompt, no loss of items. Lower-right stairs decorative, do not bypass lift. Provide E Return to Hub from safe checkpoint if stranded. Use safe return prompt near lower floor (E when no other interaction is in range) or checkpoint menu; never trap the player. For planks, require rope_collected AND lift_ridden. Treat lower right stairs as backdrop. The right exit is available even before collecting planks.",
+      "image": "backgrounds/challenge.png"
+    },
+    "hollow": {
+      "spawn_feet": [
+        300,
+        526
+      ],
+      "walk_surfaces": [
+        [
+          [
+            35,
+            526
+          ],
+          [
+            450,
+            535
+          ],
+          [
+            700,
+            533
+          ],
+          [
+            1050,
+            540
+          ],
+          [
+            1450,
+            540
+          ],
+          [
+            1800,
+            530
+          ],
+          [
+            2150,
+            526
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "id": "rune_leaf",
+          "file": "assets/rune_leaf.png",
+          "rect": [
+            1000,
+            187,
+            80,
+            80
+          ],
+          "condition": "lantern_on and energy>0 and near_door_1"
+        },
+        {
+          "id": "rune_crystal",
+          "file": "assets/rune_crystal.png",
+          "rect": [
+            1310,
+            166,
+            80,
+            80
+          ],
+          "condition": "lantern_on and energy>0 and near_door_2"
+        },
+        {
+          "id": "rune_moon",
+          "file": "assets/rune_moon.png",
+          "rect": [
+            1615,
+            187,
+            80,
+            80
+          ],
+          "condition": "lantern_on and energy>0 and near_door_3"
+        }
+      ],
+      "triggers": [
+        {
+          "id": "return_left",
+          "rect": [
+            55,
+            280,
+            220,
+            250
+          ],
+          "action": "E",
+          "destination": "hub",
+          "spawn_feet": [
+            960,
+            410
+          ]
+        },
+        {
+          "id": "charge_and_clue",
+          "rect": [
+            600,
+            325,
+            160,
+            210
+          ],
+          "action": "E",
+          "effect": "energy=100; show crystal clue"
+        },
+        {
+          "id": "door1",
+          "rect": [
+            935,
+            265,
+            210,
+            275
+          ],
+          "action": "E",
+          "effect": "wrong_door_hint"
+        },
+        {
+          "id": "door2",
+          "rect": [
+            1245,
+            250,
+            210,
+            290
+          ],
+          "action": "E",
+          "requires": "rune_crystal_seen",
+          "effect": "two_chest_modal"
+        },
+        {
+          "id": "door3",
+          "rect": [
+            1550,
+            265,
+            210,
+            275
+          ],
+          "action": "E",
+          "effect": "wrong_door_hint"
+        },
+        {
+          "id": "return_right",
+          "rect": [
+            1920,
+            300,
+            220,
+            235
+          ],
+          "action": "E",
+          "destination": "hub",
+          "spawn_feet": [
+            960,
+            410
+          ]
+        }
+      ],
+      "notes": "All arches are interacted with from foreground path using E; steps are visual depth only. Charger shows crystal clue. L reveals rune near door; record seen state. Middle crystal door opens modal with two chests; lantern reveals correct chest; wrong chest empty, correct chest grants hook once. Close modal anytime, both exit arches return to same hub door.",
+      "image": "backgrounds/hollow.png"
+    }
+  },
+  "hud": {
+    "hearts": {
+      "full": "hud/heart_full.png",
+      "empty": "hud/heart_empty.png",
+      "rects": [
+        [
+          22,
+          18,
+          38,
+          38
+        ],
+        [
+          65,
+          18,
+          38,
+          38
+        ],
+        [
+          108,
+          18,
+          38,
+          38
+        ]
+      ]
+    },
+    "energy": {
+      "empty": "hud/energy_empty.png",
+      "full": "hud/energy_fill_aligned.png",
+      "rect": [
+        20,
+        62,
+        240,
+        65
+      ],
+      "value_range": [
+        0,
+        100
+      ],
+      "clip_fraction_x": [
+        0.22,
+        0.94
+      ]
+    },
+    "inventory": {
+      "slot": "hud/slot.png",
+      "items": [
+        "rope",
+        "planks",
+        "hook"
+      ],
+      "rects": [
+        [
+          1020,
+          65,
+          72,
+          65
+        ],
+        [
+          1100,
+          65,
+          72,
+          65
+        ],
+        [
+          1180,
+          65,
+          72,
+          65
+        ]
+      ]
+    },
+    "key_counter": [
+      1090,
+      15,
+      170,
+      40
+    ],
+    "objective": [
+      375,
+      12,
+      510,
+      58
+    ]
+  },
+  "puzzle": {
+    "faces": [
+      "puzzle/card_flower.png",
+      "puzzle/card_lantern.png",
+      "puzzle/card_mushroom.png",
+      "puzzle/card_crystal.png"
+    ],
+    "back": "puzzle/card_back.png",
+    "card_rects": [
+      [
+        335,
+        172,
+        132,
+        155
+      ],
+      [
+        489,
+        172,
+        132,
+        155
+      ],
+      [
+        643,
+        172,
+        132,
+        155
+      ],
+      [
+        797,
+        172,
+        132,
+        155
+      ],
+      [
+        335,
+        352,
+        132,
+        155
+      ],
+      [
+        489,
+        352,
+        132,
+        155
+      ],
+      [
+        643,
+        352,
+        132,
+        155
+      ],
+      [
+        797,
+        352,
+        132,
+        155
+      ]
+    ],
+    "timer_seconds": 60,
+    "preview_seconds": 3,
+    "mismatch_seconds": 1,
+    "timer_rect": [
+      940,
+      95,
+      160,
+      40
+    ],
+    "pairs_rect": [
+      495,
+      550,
+      290,
+      45
+    ],
+    "restart_rect": [
+      315,
+      610,
+      175,
+      52
+    ],
+    "close_rect": [
+      1035,
+      85,
+      50,
+      50
+    ],
+    "notes": "Render English dynamic labels. Shuffle 4 pairs. Use dark overlay and existing blank UI assets. Never bake cards or timer into background."
+  }
+}

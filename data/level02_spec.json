@@ -1,0 +1,358 @@
+{
+  "status": "handoff with tested standalone logic; Pygame and dry basin art remain unverified",
+  "coords": "native pixels, y down, surface [x_start,x_end,foot_y]",
+  "rooms": {
+    "station_entrance": {
+      "surfaces": [
+        [
+          55,
+          670,
+          445
+        ],
+        [
+          795,
+          985,
+          470
+        ],
+        [
+          1185,
+          1430,
+          470
+        ],
+        [
+          1040,
+          1190,
+          385
+        ],
+        [
+          1450,
+          1840,
+          385
+        ],
+        [
+          1840,
+          1990,
+          350
+        ],
+        [
+          1990,
+          2140,
+          340
+        ]
+      ],
+      "spawn": [
+        160,
+        445
+      ],
+      "exit": [
+        2080,
+        340
+      ],
+      "drain_control": [
+        1320,
+        470
+      ],
+      "charger": [
+        90,
+        445
+      ],
+      "water": {
+        "bounds": [
+          670,
+          528,
+          2156,
+          650
+        ],
+        "high_y": 528,
+        "low_y": 650,
+        "dry_plate": "v2/area01/basin_wall.png",
+        "quality": "approved wall and floor sprites; ladder extended to dry floor",
+        "transition": "Expose approved dry wall above descending waterline; reveal solid ground on completion."
+      },
+      "exit_requires": "drain1",
+      "native_size": [
+        2156,
+        729
+      ]
+    },
+    "water_channel_lift": {
+      "surfaces": [
+        [
+          40,
+          560,
+          415
+        ],
+        [
+          572,
+          700,
+          475
+        ],
+        [
+          770,
+          960,
+          425
+        ],
+        [
+          1065,
+          1200,
+          475
+        ],
+        [
+          1185,
+          1290,
+          365
+        ],
+        [
+          1570,
+          1930,
+          335
+        ],
+        [
+          1930,
+          1990,
+          285
+        ],
+        [
+          1990,
+          2045,
+          245
+        ],
+        [
+          2045,
+          2160,
+          205
+        ]
+      ],
+      "spawn": [
+        170,
+        415
+      ],
+      "exit": [
+        2100,
+        205
+      ],
+      "lift_control": [
+        1250,
+        365
+      ],
+      "lift_return_control": [
+        1630,
+        335
+      ],
+      "water": {
+        "bounds": [
+          1370,
+          350,
+          1555,
+          550
+        ],
+        "high_y": 410,
+        "low_y": 540,
+        "dry_plate": "water/lift_shaft_dry.png"
+      },
+      "lift": {
+        "center_x": 1462,
+        "width": 176,
+        "deck_y_low": 465,
+        "deck_y_high": 335,
+        "speed": 55,
+        "deck_above_water": 75,
+        "low_control_note": "Use illuminated wall plaque near left approach, not a duplicate baked valve on the right. Right baked valve is return control."
+      },
+      "exit_requires": "lift_used",
+      "native_size": [
+        2172,
+        724
+      ]
+    },
+    "dark_passage_machinery": {
+      "surfaces": [
+        [
+          55,
+          600,
+          475
+        ],
+        [
+          565,
+          870,
+          385
+        ],
+        [
+          930,
+          1370,
+          435
+        ],
+        [
+          1475,
+          1970,
+          435
+        ],
+        [
+          1970,
+          2020,
+          395
+        ],
+        [
+          2020,
+          2070,
+          370
+        ],
+        [
+          2070,
+          2160,
+          350
+        ]
+      ],
+      "spawn": [
+        155,
+        475
+      ],
+      "exit": [
+        2110,
+        350
+      ],
+      "charger": [
+        410,
+        475
+      ],
+      "clue": [
+        535,
+        265
+      ],
+      "matching_rune": [
+        880,
+        265
+      ],
+      "drain_control": [
+        1100,
+        435
+      ],
+      "gear_center": [
+        1340,
+        315
+      ],
+      "moving_platform": {
+        "x_min": 815,
+        "x_max": 1490,
+        "deck_y": 365,
+        "width": 135,
+        "speed": 105
+      },
+      "exit_requires": "drain2",
+      "native_size": [
+        2172,
+        724
+      ],
+      "drain2_visual": "Open local sluice / start flow and platform; static surrounding water stays unchanged. No global drainage claimed."
+    },
+    "main_drainage_vault": {
+      "surfaces": [
+        [
+          55,
+          1680,
+          475
+        ],
+        [
+          1680,
+          1740,
+          450
+        ],
+        [
+          1740,
+          1810,
+          425
+        ],
+        [
+          1810,
+          2160,
+          410
+        ]
+      ],
+      "spawn": [
+        155,
+        475
+      ],
+      "exit": [
+        1980,
+        410
+      ],
+      "puzzle_control": [
+        1290,
+        475
+      ],
+      "pump_center": [
+        850,
+        370
+      ],
+      "barrier_x": 1840,
+      "key_center": [
+        1980,
+        295
+      ],
+      "exit_requires": "key_collected",
+      "native_size": [
+        2172,
+        724
+      ]
+    }
+  },
+  "movement_candidate": {
+    "speed": 340,
+    "jump_velocity": -700,
+    "gravity": 1800,
+    "maximum_rise": 136.1,
+    "same_height_range": 264.4,
+    "note": "use existing Level01 physics first; these values are only reference, validate with actual hitbox"
+  },
+  "lighting": {
+    "ambient_tint": [
+      7,
+      10,
+      22
+    ],
+    "mask_mode": "L alpha",
+    "radius": 250,
+    "activation_ms": 350,
+    "deactivation_ms": 300,
+    "strength": 0.96
+  },
+  "state_order": [
+    "drain1",
+    "lift_used",
+    "clue_seen",
+    "drain2",
+    "puzzle_solved",
+    "key_collected"
+  ],
+  "mechanisms": {
+    "water": "clip to local basin, interpolate top y, draw dry plate beneath, never move baked global background",
+    "valves": "use baked body; animate only separate wheel if aligned and original wheel hidden; otherwise use interaction highlight and water movement",
+    "pump": "use baked housing, animate independent flow and small indicator; do not overlay entire pump",
+    "barrier": "clip magical seal to existing reward arch; do not add duplicate stone frame",
+    "runes": "reveal only near illuminated plaques; existing faint engravings remain decorative"
+  },
+  "asset_anchors": {
+    "floating_platform": {
+      "pivot": "top deck center",
+      "width": 176,
+      "foot_offset_y_ratio": 0.17
+    },
+    "moving_platform": {
+      "pivot": "top deck center",
+      "width": 105,
+      "foot_offset_y_ratio": 0.12
+    },
+    "bronze_gear": {
+      "pivot": "center",
+      "width": 110
+    },
+    "blue_key": {
+      "pivot": "center",
+      "height": 95
+    },
+    "valve_wheel": {
+      "pivot": "center",
+      "width": 78
+    }
+  }
+}

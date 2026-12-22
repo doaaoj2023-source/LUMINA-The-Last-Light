@@ -1,0 +1,300 @@
+{
+  "resolution": [
+    1280,
+    720
+  ],
+  "grid_origin": [
+    440,
+    181
+  ],
+  "cell_size": 81,
+  "rows": 5,
+  "cols": 5,
+  "source": {
+    "row": 2,
+    "col": 0,
+    "port": "W"
+  },
+  "outlet": {
+    "row": 3,
+    "col": 4,
+    "port": "E"
+  },
+  "timer_center": [
+    1015,
+    201
+  ],
+  "timer_seconds": 90,
+  "buttons": {
+    "start": [
+      250,
+      613,
+      233,
+      61
+    ],
+    "restart": [
+      525,
+      613,
+      231,
+      61
+    ],
+    "close": [
+      798,
+      613,
+      233,
+      61
+    ],
+    "x": [
+      1064,
+      50,
+      81,
+      81
+    ]
+  },
+  "rotation": "clockwise quarter turns; N=0,E=1,S=2,W=3",
+  "sprite_ports": {
+    "straight": [
+      0,
+      2
+    ],
+    "elbow": [
+      1,
+      2
+    ],
+    "tee": [
+      1,
+      2,
+      3
+    ],
+    "cross": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "solution": [
+    [
+      {
+        "type": "elbow",
+        "rotation": 0
+      },
+      {
+        "type": "elbow",
+        "rotation": 1
+      },
+      {
+        "type": "straight",
+        "rotation": 0
+      },
+      {
+        "type": "straight",
+        "rotation": 2
+      },
+      {
+        "type": "straight",
+        "rotation": 0
+      }
+    ],
+    [
+      {
+        "type": "straight",
+        "rotation": 0
+      },
+      {
+        "type": "elbow",
+        "rotation": 3
+      },
+      {
+        "type": "elbow",
+        "rotation": 1
+      },
+      {
+        "type": "straight",
+        "rotation": 1
+      },
+      {
+        "type": "straight",
+        "rotation": 2
+      }
+    ],
+    [
+      {
+        "type": "elbow",
+        "rotation": 2
+      },
+      {
+        "type": "straight",
+        "rotation": 1
+      },
+      {
+        "type": "elbow",
+        "rotation": 3
+      },
+      {
+        "type": "elbow",
+        "rotation": 1
+      },
+      {
+        "type": "straight",
+        "rotation": 3
+      }
+    ],
+    [
+      {
+        "type": "straight",
+        "rotation": 0
+      },
+      {
+        "type": "straight",
+        "rotation": 0
+      },
+      {
+        "type": "straight",
+        "rotation": 0
+      },
+      {
+        "type": "straight",
+        "rotation": 0
+      },
+      {
+        "type": "elbow",
+        "rotation": 0
+      }
+    ],
+    [
+      {
+        "type": "straight",
+        "rotation": 2
+      },
+      {
+        "type": "straight",
+        "rotation": 2
+      },
+      {
+        "type": "straight",
+        "rotation": 2
+      },
+      {
+        "type": "elbow",
+        "rotation": 3
+      },
+      {
+        "type": "elbow",
+        "rotation": 2
+      }
+    ]
+  ],
+  "initial": [
+    [
+      {
+        "type": "elbow",
+        "rotation": 3
+      },
+      {
+        "type": "elbow",
+        "rotation": 0
+      },
+      {
+        "type": "straight",
+        "rotation": 3
+      },
+      {
+        "type": "straight",
+        "rotation": 1
+      },
+      {
+        "type": "straight",
+        "rotation": 3
+      }
+    ],
+    [
+      {
+        "type": "straight",
+        "rotation": 1
+      },
+      {
+        "type": "elbow",
+        "rotation": 2
+      },
+      {
+        "type": "elbow",
+        "rotation": 3
+      },
+      {
+        "type": "straight",
+        "rotation": 2
+      },
+      {
+        "type": "straight",
+        "rotation": 1
+      }
+    ],
+    [
+      {
+        "type": "elbow",
+        "rotation": 3
+      },
+      {
+        "type": "straight",
+        "rotation": 3
+      },
+      {
+        "type": "elbow",
+        "rotation": 0
+      },
+      {
+        "type": "elbow",
+        "rotation": 3
+      },
+      {
+        "type": "straight",
+        "rotation": 0
+      }
+    ],
+    [
+      {
+        "type": "straight",
+        "rotation": 2
+      },
+      {
+        "type": "straight",
+        "rotation": 2
+      },
+      {
+        "type": "straight",
+        "rotation": 1
+      },
+      {
+        "type": "straight",
+        "rotation": 1
+      },
+      {
+        "type": "elbow",
+        "rotation": 2
+      }
+    ],
+    [
+      {
+        "type": "straight",
+        "rotation": 0
+      },
+      {
+        "type": "straight",
+        "rotation": 1
+      },
+      {
+        "type": "straight",
+        "rotation": 3
+      },
+      {
+        "type": "elbow",
+        "rotation": 2
+      },
+      {
+        "type": "elbow",
+        "rotation": 3
+      }
+    ]
+  ]
+}

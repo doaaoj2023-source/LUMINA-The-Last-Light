@@ -1,0 +1,268 @@
+{
+  "character": "Lumina",
+  "game_ready_frame_px": [
+    512,
+    640
+  ],
+  "pivot_px": [
+    264,
+    605
+  ],
+  "original_resolution_note": "Images are extracted from illustrated sprite sheets. Canvas resolution is NOT native per-character painted detail.",
+  "animations": {
+    "idle": {
+      "fps": 8.33,
+      "frames": [
+        {
+          "right": "assets/characters/lumina/idle/idle_00.png",
+          "left": "assets/characters/lumina/idle/idle_00_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/idle/idle_01.png",
+          "left": "assets/characters/lumina/idle/idle_01_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/idle/idle_02.png",
+          "left": "assets/characters/lumina/idle/idle_02_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/idle/idle_03.png",
+          "left": "assets/characters/lumina/idle/idle_03_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/idle/idle_04.png",
+          "left": "assets/characters/lumina/idle/idle_04_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/idle/idle_05.png",
+          "left": "assets/characters/lumina/idle/idle_05_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/idle/idle_06.png",
+          "left": "assets/characters/lumina/idle/idle_06_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/idle/idle_07.png",
+          "left": "assets/characters/lumina/idle/idle_07_left.png"
+        }
+      ],
+      "duration_ms": 120,
+      "directions": [
+        "right",
+        "left"
+      ]
+    },
+    "walk": {
+      "fps": 10.0,
+      "frames": [
+        {
+          "right": "assets/characters/lumina/walk/walk_00.png",
+          "left": "assets/characters/lumina/walk/walk_00_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/walk/walk_01.png",
+          "left": "assets/characters/lumina/walk/walk_01_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/walk/walk_02.png",
+          "left": "assets/characters/lumina/walk/walk_02_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/walk/walk_03.png",
+          "left": "assets/characters/lumina/walk/walk_03_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/walk/walk_04.png",
+          "left": "assets/characters/lumina/walk/walk_04_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/walk/walk_05.png",
+          "left": "assets/characters/lumina/walk/walk_05_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/walk/walk_06.png",
+          "left": "assets/characters/lumina/walk/walk_06_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/walk/walk_07.png",
+          "left": "assets/characters/lumina/walk/walk_07_left.png"
+        }
+      ],
+      "duration_ms": 100,
+      "directions": [
+        "right",
+        "left"
+      ]
+    },
+    "run": {
+      "fps": 11.76,
+      "frames": [
+        {
+          "right": "assets/characters/lumina/run/run_00.png",
+          "left": "assets/characters/lumina/run/run_00_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/run/run_01.png",
+          "left": "assets/characters/lumina/run/run_01_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/run/run_02.png",
+          "left": "assets/characters/lumina/run/run_02_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/run/run_03.png",
+          "left": "assets/characters/lumina/run/run_03_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/run/run_04.png",
+          "left": "assets/characters/lumina/run/run_04_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/run/run_05.png",
+          "left": "assets/characters/lumina/run/run_05_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/run/run_06.png",
+          "left": "assets/characters/lumina/run/run_06_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/run/run_07.png",
+          "left": "assets/characters/lumina/run/run_07_left.png"
+        }
+      ],
+      "duration_ms": 85,
+      "directions": [
+        "right",
+        "left"
+      ]
+    },
+    "jump": {
+      "fps": 9.52,
+      "frames": [
+        {
+          "right": "assets/characters/lumina/jump/jump_00.png",
+          "left": "assets/characters/lumina/jump/jump_00_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/jump/jump_01.png",
+          "left": "assets/characters/lumina/jump/jump_01_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/jump/jump_02.png",
+          "left": "assets/characters/lumina/jump/jump_02_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/jump/jump_03.png",
+          "left": "assets/characters/lumina/jump/jump_03_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/jump/jump_04.png",
+          "left": "assets/characters/lumina/jump/jump_04_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/jump/jump_05.png",
+          "left": "assets/characters/lumina/jump/jump_05_left.png"
+        }
+      ],
+      "duration_ms": 105,
+      "directions": [
+        "right",
+        "left"
+      ]
+    },
+    "fall": {
+      "fps": 7.14,
+      "frames": [
+        {
+          "right": "assets/characters/lumina/fall/fall_00.png",
+          "left": "assets/characters/lumina/fall/fall_00_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/fall/fall_01.png",
+          "left": "assets/characters/lumina/fall/fall_01_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/fall/fall_02.png",
+          "left": "assets/characters/lumina/fall/fall_02_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/fall/fall_03.png",
+          "left": "assets/characters/lumina/fall/fall_03_left.png"
+        }
+      ],
+      "duration_ms": 140,
+      "directions": [
+        "right",
+        "left"
+      ]
+    },
+    "land": {
+      "fps": 10.53,
+      "frames": [
+        {
+          "right": "assets/characters/lumina/land/land_00.png",
+          "left": "assets/characters/lumina/land/land_00_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/land/land_01.png",
+          "left": "assets/characters/lumina/land/land_01_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/land/land_02.png",
+          "left": "assets/characters/lumina/land/land_02_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/land/land_03.png",
+          "left": "assets/characters/lumina/land/land_03_left.png"
+        }
+      ],
+      "duration_ms": 95,
+      "directions": [
+        "right",
+        "left"
+      ]
+    },
+    "interact": {
+      "fps": 5.88,
+      "frames": [
+        {
+          "right": "assets/characters/lumina/interact/interact_00.png",
+          "left": "assets/characters/lumina/interact/interact_00_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/interact/interact_01.png",
+          "left": "assets/characters/lumina/interact/interact_01_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/interact/interact_02.png",
+          "left": "assets/characters/lumina/interact/interact_02_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/interact/interact_03.png",
+          "left": "assets/characters/lumina/interact/interact_03_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/interact/interact_04.png",
+          "left": "assets/characters/lumina/interact/interact_04_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/interact/interact_05.png",
+          "left": "assets/characters/lumina/interact/interact_05_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/interact/interact_06.png",
+          "left": "assets/characters/lumina/interact/interact_06_left.png"
+        },
+        {
+          "right": "assets/characters/lumina/interact/interact_07.png",
+          "left": "assets/characters/lumina/interact/interact_07_left.png"
+        }
+      ],
+      "duration_ms": 170,
+      "directions": [
+        "right",
+        "left"
+      ]
+    }
+  }
+}
